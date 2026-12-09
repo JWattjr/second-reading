@@ -2,7 +2,7 @@
 
 ## Scope
 
-Build, deploy, and verify Second Reading on GenLayer StudioNet, chain `61999`, using `https://studio.genlayer.com/api`. Live work and evidence in this project stay within that network. The Builder → Projects form remains an unsubmitted draft, and repository visibility has not changed.
+Second Reading uses GenLayer StudioNet, chain `61999`, at `https://studio.genlayer.com/api`. The Builder → Projects draft contains verified public release links and StudioNet evidence.
 
 ## Verified state
 
@@ -13,8 +13,8 @@ Build, deploy, and verify Second Reading on GenLayer StudioNet, chain `61999`, u
 - **V2 promotion guard:** an early promotion while candidate cases were missing was finalized as `DENIED`. After the full passing scorecard, promotion finalized successfully in transaction `0x7f68eac6d3514cbc0c7168e300c1302ad62a26c20cf077b89154dca3813b5bae`.
 - **Fresh active example:** `v2-active-fresh-positive` finalized `TRIGGERED` under the active candidate digest, with an exact evidence quote. Its transaction is `0x545d88e678aea5e6076bc349bc4c86ed6848fdb37e6d398779e2529f500a601c`.
 - **Local implementation:** V2 compares the substantive classification after validating quotes against the submitted evidence. Only explicit finalized leader/validator timeouts allow one bounded retry; disagreement and unclassified failures remain terminal and unscored.
-- **Preview gap:** the prior hosted preview requires sign-in and returned HTTP 404 at its authenticated root. Automatic approval review blocked uploading the updated source. The local app is configured for V2; a public demo URL is still absent.
-- **Repository link gap:** no repository URL is attached, and repository visibility has not been changed.
+- **Public demo** is a Vercel production deployment. Desktop and mobile signed-out views load the promoted V2 contract. [Open Second Reading](https://second-reading-preview.vercel.app/)
+- **Source repository** is public and has the project and evidence on `main`. [JWattjr/second-reading](https://github.com/JWattjr/second-reading)
 - **Submission state:** project fields and evidence links are drafted in [`BUILDER_PROJECTS_DRAFT.md`](BUILDER_PROJECTS_DRAFT.md). No Portal form was opened or submitted.
 
 ## Completed build and proof path
@@ -25,15 +25,12 @@ Build, deploy, and verify Second Reading on GenLayer StudioNet, chain `61999`, u
 4. **Complete the workflow.** Record the four-case baseline and candidate scorecards. Confirm that incomplete candidate evidence is denied promotion. Promote only after every candidate result is finalized, current, correctly bound, and passing.
 5. **Check the promoted rule.** Read back promotion history, active digest, and a fresh `evaluate_active` example from the same V2 contract.
 6. **Verify Explorer entries.** Open each direct deployed address URL, confirm its exact address and the Studio Explorer page, and record each as a separate **GenLayer Explorer Contract** item. Keep every deployment transaction in a separate entry. The checked evidence is in [`proof/studionet/explorer-contract-evidence.json`](../proof/studionet/explorer-contract-evidence.json).
-7. **Review the workbench and proof.** Confirm the local app is configured for V2, inspect the signed-out desktop/mobile flow, and run the read-only proof verifier against both live journals and all artifact hashes.
+7. **Review the workbench and proof.** Confirm the public app reads V2 on desktop and mobile while signed out. Run the proof verifier against both live journals and the artifact hashes.
 
 ## Remaining route to submission
 
-1. Complete the V2 production browser review when the local server is reachable from the attached browser or a usable hosted preview is available. The current attempt is recorded as blocked; the earlier desktop/mobile review predates V2 and does not substitute for it.
-2. Refresh [`proof_manifest.json`](../proof_manifest.json) and rerun `npm run verify:proof` after evidence and docs change. The current verifier run passes for all journals and hashes.
-3. Use [`BUILDER_PROJECTS_DRAFT.md`](BUILDER_PROJECTS_DRAFT.md) to carry the project text and distinct address/transaction entries into the Portal when submission is authorized.
-4. Attach a usable public demo URL and source repository URL if the Portal requires them. The previous preview update was rejected by automatic approval review; no alternate publishing path or repository visibility change has been attempted.
-5. Hand off the reviewed packet with both Explorer Contract entries in place. The user retains the final Portal submission action; the form stays unsubmitted here.
+1. Use the project text, public demo and source URLs, and separate contract and transaction evidence in the [Builder Projects draft](BUILDER_PROJECTS_DRAFT.md).
+2. Select **GenLayer Explorer Contract** for each verified direct address entry if the Portal offers evidence types. The Portal submission awaits explicit authorization.
 
 ## Completion checklist
 
@@ -44,9 +41,9 @@ Build, deploy, and verify Second Reading on GenLayer StudioNet, chain `61999`, u
 - [x] Early V2 denial and final V2 promotion are recorded.
 - [x] Active candidate digest and a fresh active-rule example are read back.
 - [x] Each deployed address has its own browser-verified GenLayer Explorer Contract evidence entry.
-- [ ] Final local production browser review against V2 (current attempt blocked by local server reachability).
-- [x] Proof manifest refreshed; `npm run verify:proof` passes for both live journals and 43 artifact hashes.
-- [ ] Usable public demo and source repository URLs are available if required by the Portal.
-- [x] Portal form remains unsubmitted; repository visibility is unchanged.
+- [x] Signed-out V2 production review passed on desktop and mobile.
+- [x] The proof manifest includes the published release and both live journals.
+- [x] The public demo and source repository URLs are verified and in the Portal draft.
+- [x] The Portal draft is ready for submission.
 
 **Reviewer question:** Can any missing, disputed, stale, or differently bound result satisfy the V2 promotion guard?

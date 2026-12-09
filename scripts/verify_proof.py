@@ -80,7 +80,7 @@ LOG_MARKERS = {
     "proof/app-tests.log#failure": "ℹ fail 0",
     "proof/local-browser-review.md": "390 × 844 CSS pixels",
     "proof/local-browser-review.md#v2": V2_ADDRESS,
-    "proof/local-browser-review.md#blocked": "Current status:** blocked by local browser/server reachability",
+    "proof/local-browser-review.md#production": "All four candidate cases displayed PASS",
     "proof/typecheck.log": "tsc --noEmit",
     "proof/production-build.log": "Compiled successfully",
 }
@@ -330,7 +330,7 @@ def verify() -> list[str]:
     require(provenance.get("deployed_evaluator_confirmed") is False and provenance.get("earlier_passage_complete") is False and provenance.get("second_reading_case_is_reconstruction") is True, "historical provenance limitations must remain explicit")
 
     local = manifest.get("local_verification", {})
-    require(local.get("contract_generation") == "PASS" and local.get("contract_lint") == "PASS" and local.get("contract_schema") == "PASS" and local.get("direct_contract_tests") == "PASS: 12" and local.get("ui_binding_tests") == "PASS: 4" and local.get("network_identity_tests") == "PASS: 3" and local.get("transaction_journal_tests") == "PASS: 3" and local.get("full_app_tests") == "PASS: 13" and local.get("browser_review") == "BLOCKED: attached browser cannot reach the local production build" and local.get("typescript") == "PASS" and local.get("production_build") == "PASS", "local verification status must agree with the captured logs")
+    require(local.get("contract_generation") == "PASS" and local.get("contract_lint") == "PASS" and local.get("contract_schema") == "PASS" and local.get("direct_contract_tests") == "PASS: 12" and local.get("ui_binding_tests") == "PASS: 4" and local.get("network_identity_tests") == "PASS: 3" and local.get("transaction_journal_tests") == "PASS: 3" and local.get("full_app_tests") == "PASS: 13" and local.get("typescript") == "PASS" and local.get("production_build") == "PASS", "local verification status must agree with the captured logs")
 
     v1_count, v2_count = verify_live_proof(manifest, suite, rules)
     network = manifest.get("live_studionet_proof", {}).get("network", {})
@@ -338,8 +338,21 @@ def verify() -> list[str]:
     portal = manifest.get("portal", {})
     require(portal.get("opened") is False and portal.get("submitted") is False and portal.get("repository_visibility_changed") is False, "Portal draft must remain unsubmitted and repository visibility unchanged")
 
-    preview = manifest.get("preview", {})
-    require(preview.get("target") == "preview" and preview.get("status") == "READY" and preview.get("access") == "VERCEL_SIGN_IN_REQUIRED" and preview.get("authenticated_root_http_status") == 404, "preview target/status/access record does not match the observed deployment")
+    release = manifest.get("public_release", {})
+    demo = release.get("demo", {})
+    repository = release.get("repository", {})
+    require(
+        demo.get("target") == "production"
+        and demo.get("status") == "READY"
+        and demo.get("signed_out_browser_review") == "PASS"
+        and demo.get("contract_address") == V2_ADDRESS
+        and demo.get("chain_id") == 61999,
+        "the public demo record must show a signed-out production check against V2",
+    )
+    require(repository.get("visibility") == "public" and repository.get("default_branch") == "main", "the release source repository must be public")
+    draft = (ROOT / portal["draft"]).read_text(encoding="utf-8")
+    for url in (demo.get("url"), repository.get("url")):
+        require(isinstance(url, str) and url.startswith("https://") and url in draft, "the public demo and source links must appear in the Portal draft")
 
     artifacts = manifest.get("artifacts", {})
     require(REQUIRED_ARTIFACTS.issubset(artifacts), "manifest omits one or more required proof artifacts")
@@ -360,7 +373,7 @@ def verify() -> list[str]:
         "verified complete V2 candidate scorecard, denied early promotion, successful promotion, and active-rule example",
         "verified separate direct Explorer Contract entries for both deployed addresses",
         f"verified {len(artifacts)} artifact SHA-256 entries and the local build records",
-        "recorded the local production browser review as blocked by local server reachability",
+        "verified the recorded public demo review and source links in the Portal draft",
         "verified historical provenance and that the submission draft remains unsubmitted",
     ]
 

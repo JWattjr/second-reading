@@ -12,9 +12,9 @@ See [the scale plan and autonomous continuation prompt](docs/SCALE_AND_CONTINUAT
 - **V1 retry-log defect:** the two cosmetic-case disagreements were recorded in V1's immutable failure log as owner-attested infrastructure failures. That classification is inaccurate. The incomplete-record disagreement remains reserved and unscored. All three receipts are preserved in the [StudioNet completion plan](docs/STUDIONET_SUBMISSION_PLAN.md).
 - **V2 contract:** active on StudioNet at [`0xAb1c828c714e82df578e6b412AA26dF68bE3d560`](https://explorer-studio.genlayer.com/address/0xAb1c828c714e82df578e6b412AA26dF68bE3d560). Its V2 baseline is 1/4; the candidate passed all four frozen expectations and was promoted. The active digest is `3ad15592777644a1f0d69dfa57b7a908dc0fa6698db63c6535e9edaed9c4a0df`. A fresh active-rule example finalized as `TRIGGERED`. The direct Explorer address page was browser-verified on 2026-12-09 and is separate from deployment and promotion transaction evidence.
 - **V2 failure handling:** quote-grounded classifications agree on the substantive outcome. Consensus disagreement and unclassified failure are terminal and unscored; only explicit validator/leader timeout permits one bounded retry.
-- **Local checks:** contract generation, lint, schema, 12 direct tests, 13 app tests, TypeScript, and production build passed. The final V2 browser review is blocked because the attached browser cannot reach the local production server; this is recorded without claiming a UI pass.
-- **Hosted preview:** [The earlier Vercel preview](https://second-reading-preview-pzmstdrqs-wattxs-projects.vercel.app) belongs to the isolated Hobby project and shows Ready in Vercel. Signed-out visitors reach Vercel authentication, and an authenticated check of `/` returned HTTP 404. Automatic approval review blocked uploading the verified local source to update that preview.
-- **Submission gaps:** no usable public demo URL or source repository URL is attached. The local app is configured for V2. Repository visibility is unchanged.
+- **Public demo** runs on Vercel production. Signed-out desktop and mobile checks showed all four candidate cases passing, the promoted state, and the fresh active example. [Open Second Reading](https://second-reading-preview.vercel.app/)
+- **Public source** includes the workbench, contract, tests, and proof journals. [JWattjr/second-reading](https://github.com/JWattjr/second-reading)
+- **Local checks** passed for contract generation, lint, schema, 12 direct tests, 13 app tests, TypeScript, and the production build.
 - **Portal:** no form was opened or submitted. A field-ready evidence draft is in [`docs/BUILDER_PROJECTS_DRAFT.md`](docs/BUILDER_PROJECTS_DRAFT.md), with a separate direct Explorer Contract entry for V1 and V2.
 
 ## Historical case and provenance
@@ -104,9 +104,9 @@ See the [StudioNet submission plan](docs/STUDIONET_SUBMISSION_PLAN.md) for check
 
 ## Proof files
 
-- [`proof_manifest.json`](proof_manifest.json) — local hashes, captured check records, preview status, both deployed versions, and the active V2 readback.
+- [`proof_manifest.json`](proof_manifest.json) — artifact hashes, public release details, both deployed versions, and the active V2 readback.
 - [`scripts/verify_proof.py`](scripts/verify_proof.py) — read-only verifier; it performs no network calls or writes.
 - [`proof/studionet/live-proof-v1.json`](proof/studionet/live-proof-v1.json) and [`live-proof-v2.json`](proof/studionet/live-proof-v2.json) — hash-first transaction journals and contract readbacks for both deployed versions.
 - [`proof/studionet/explorer-contract-evidence.json`](proof/studionet/explorer-contract-evidence.json) — distinct, browser-verified Explorer Contract entries for both deployed addresses.
 - [`public/evidence/historical-fine-print-v1.json`](public/evidence/historical-fine-print-v1.json) — preserved historical receipt and limitations.
-- [`docs/BUILDER_PROJECTS_DRAFT.md`](docs/BUILDER_PROJECTS_DRAFT.md) — Portal field and evidence draft; public demo and source repository URLs are still absent.
+- [`docs/BUILDER_PROJECTS_DRAFT.md`](docs/BUILDER_PROJECTS_DRAFT.md) — Portal field and evidence draft with the public demo and source links.

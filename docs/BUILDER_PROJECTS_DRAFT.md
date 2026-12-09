@@ -7,10 +7,10 @@
 - **Title:** Second Reading
 - **Short description:** An onchain regression workbench that compares judgment rules against a frozen evidence suite before promotion.
 - **Project description:** Second Reading stores a frozen four-case policy-change suite and immutable rule versions. Every accepted result is bound to its suite, evidence, rule digest, and run ID. The owner can promote a candidate only after the baseline is complete and every candidate case passes its frozen expectation. The deployed V2 contract validates each quote against its own evidence and compares the substantive outcome; finalized consensus disagreement is preserved without a semantic score, while only explicit timeout classes allow one bounded retry. V2 passed all four frozen candidate expectations and is active. The historical cosmetic-date case is a reconstruction of retained evidence, not an exact replay. Passing establishes behavior on these four cases only.
-- **App/demo URL:** No usable public demo URL is available. The local production build is configured for the active StudioNet contract; the earlier hosted preview requires sign-in and its root route returned HTTP 404.
+- **App/demo URL** Verified signed out against the active V2 contract. [Open Second Reading](https://second-reading-preview.vercel.app/)
 - **Network:** GenLayer StudioNet, chain `61999`.
 - **Active contract:** V2, `0xAb1c828c714e82df578e6b412AA26dF68bE3d560`.
-- **Source repository:** No repository URL is attached. Repository visibility has not been changed.
+- **Source repository** Verified public with the source and proof packet on `main`. [JWattjr/second-reading](https://github.com/JWattjr/second-reading)
 
 ## Contract evidence entries
 
@@ -49,10 +49,10 @@ These transaction links complement the direct contract entries above; they do no
 - V2 premature promotion was denied; final promotion succeeded only after the complete candidate scorecard passed.
 - Fresh V2 active-rule readback: `v2-active-fresh-positive` → `TRIGGERED`, with the active candidate digest.
 - Historical provenance and limitations: [`public/evidence/historical-fine-print-v1.json`](../public/evidence/historical-fine-print-v1.json).
-- Local build, reproduction steps, current preview limitation, and proof integrity check: [`README.md`](../README.md), [`proof_manifest.json`](../proof_manifest.json), and [`docs/STUDIONET_SUBMISSION_PLAN.md`](STUDIONET_SUBMISSION_PLAN.md).
+- Production demo, reproducibility, and proof integrity. [README](../README.md), [proof manifest](../proof_manifest.json), and [submission plan](STUDIONET_SUBMISSION_PLAN.md).
 
 ## Handoff notes
 
 - Add each direct Explorer address above as its own **GenLayer Explorer Contract** evidence item.
 - Keep deployment, promotion, and evaluation transaction links as separate transaction evidence.
-- A public app/demo URL and repository URL remain unavailable. Do not claim the prior preview works, submit the Portal form, or change repository visibility.
+- Use the public production URL above for the demo. The Portal form awaits submission.

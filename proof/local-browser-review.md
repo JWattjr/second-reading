@@ -22,4 +22,14 @@ This earlier review predates the V2 live deployment and does not verify the curr
 - The attached in-app browser and Chrome session could not connect to that local server. Chrome reported connection timeout/refusal, so no current DOM, screenshot, responsive layout, or contract-backed UI state could be observed.
 - A short-lived local HTTP probe returned `200` once, then subsequent requests were refused; this was not a stable browser review and is not treated as a pass.
 
-**Current status:** blocked by local browser/server reachability. The previous hosted preview still requires sign-in and its authenticated root route returned HTTP 404. No working public demo URL is available.
+## Public V2 production review
+
+On December 9, 2026, the [production demo](https://second-reading-preview.vercel.app/) opened without authentication. The browser displayed the exact V2 contract address and StudioNet chain `61999`.
+
+| Check | Observed result |
+| --- | --- |
+| Desktop, 1280 CSS pixels | All four candidate cases displayed PASS. The promotion register read PROMOTED and the fresh active-rule example `v2-active-fresh-positive` was visible. The document fit the viewport. |
+| Signed-out controls | Baseline and candidate runs, promotion, and a fresh active-rule evaluation were disabled. |
+| Mobile, 390 × 844 CSS pixels | The document fit the viewport and still displayed the promoted state and fresh example. Selecting case 4 displayed the incomplete record and its evidence excerpt. |
+
+The V2 review used the public production deployment because the attached browser could not reach the earlier local preview.
