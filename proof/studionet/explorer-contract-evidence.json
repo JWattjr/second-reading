@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "network": "GenLayer StudioNet",
+  "chain_id": 61999,
+  "evidence_type": "GenLayer Explorer Contract",
+  "verification_date": "2026-12-09",
+  "verification_method": "Opened each direct address URL in a browser and confirmed the Studio Explorer page title and exact displayed contract address.",
+  "contracts": [
+    {
+      "version": "V1",
+      "address": "0x1D4729B0c37f60EfB9Ef42089bd185E47f32ea6B",
+      "url": "https://explorer-studio.genlayer.com/address/0x1D4729B0c37f60EfB9Ef42089bd185E47f32ea6B",
+      "verified": true,
+      "page_title": "GenLayer Studio Explorer",
+      "displayed_address": "0x1D4729B0c37f60EfB9Ef42089bd185E47f32ea6B",
+      "network_observed": "GenLayer StudioNet Explorer",
+      "deployment_transaction": "0x70db302fe67718238b78e0e006e397d5c1ee33a3a2ed74d26b508561fca64662"
+    },
+    {
+      "version": "V2",
+      "address": "0xAb1c828c714e82df578e6b412AA26dF68bE3d560",
+      "url": "https://explorer-studio.genlayer.com/address/0xAb1c828c714e82df578e6b412AA26dF68bE3d560",
+      "verified": true,
+      "page_title": "GenLayer Studio Explorer",
+      "displayed_address": "0xAb1c828c714e82df578e6b412AA26dF68bE3d560",
+      "network_observed": "GenLayer StudioNet Explorer",
+      "deployment_transaction": "0x2eff45436eb0e35b7b22ef1b83bab6172f70d015eaf4f6cf3bec3d3cdb13cc96"
+    }
+  ]
+}

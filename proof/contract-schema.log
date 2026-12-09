@@ -1,0 +1,23 @@
+
+> second-reading@1.0.0 contract:schema
+> python -X utf8 -m genvm_linter.cli schema contracts/second_reading.py
+
+Warning: could not resolve latest GenVM version from genlayerlabs/genvm-manager (<urlopen error [Errno 11001] getaddrinfo failed>); checking the local cache
+
+Contract: SecondReading
+
+Constructor (0 params):
+
+Methods (12):
+  - evaluate_active(example_id, evidence_json) [write]
+  - evaluate_case(version, case_id) [write]
+  - get_active_example(example_id) [view]
+  - get_active_examples() [view]
+  - get_failure_log() [view]
+  - get_promotion_state() [view]
+  - get_promotions() [view]
+  - get_scorecard() [view]
+  - get_suite() [view]
+  - promote_candidate() [write]
+  - record_failed_attempt(version, case_id, failed_tx_hash, failure_kind) [write]
+  - reserve_case(version, case_id) [write]

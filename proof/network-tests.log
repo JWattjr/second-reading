@@ -1,0 +1,11 @@
+✔ the SDK uses the official stable StudioNet chain and RPC (1.9791ms)
+✔ evidence links use the StudioNet GenLayer Explorer (0.3674ms)
+✔ StudioNet RPC preflight rejects other networks and malformed chain IDs (0.9418ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4170.4878

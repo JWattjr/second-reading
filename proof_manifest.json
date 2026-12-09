@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "project": "Second Reading",
+  "status": "LIVE_STUDIONET_VERIFIED_ACTIVE_V2_LOCAL_BROWSER_BLOCKED_PUBLIC_DEMO_PENDING",
+  "runner": "py-genlayer:1jb45aa8ynh2a9c9xn3b7qqh8sm5q93hwfp7jqmwsfhh8jpz09h6",
+  "suite_bindings": {
+    "canonical_suite_sha256": "b3ec964e6c8223b04e30e560d2f90b653748f605ff9dfb35be1067e524c715f2",
+    "rule_text_sha256": {
+      "baseline": "25669ca50a0a595faea9e7846fc2276c9ec91afd3e7719b6ed8353c8b81e2c96",
+      "candidate": "3ad15592777644a1f0d69dfa57b7a908dc0fa6698db63c6535e9edaed9c4a0df"
+    },
+    "case_evidence_sha256": {
+      "cosmetic-date-only-timing-recovery": "0e24fd1a9b8fa732092c9df9c249c67c5a88bdc6ef739d233587c8e384c1f657",
+      "newly-added-training-condition": "5706228c499aa9603491d2d738121be61ab041c7f23adab871c754b681a44b66",
+      "training-condition-already-existed": "71aa169113c0a3ec8ff93cc80fbe2257444083c7ae91a4e7713d7dc1b11c74bd",
+      "insufficient-policy-record": "f863a398d4b2a3110bf5b4cf6110ea9c8fe38d48edf73f9938a1ce34b388f3d6"
+    }
+  },
+  "local_verification": {
+    "contract_generation": "PASS",
+    "contract_lint": "PASS",
+    "contract_schema": "PASS",
+    "direct_contract_tests": "PASS: 12",
+    "ui_binding_tests": "PASS: 4",
+    "network_identity_tests": "PASS: 3",
+    "transaction_journal_tests": "PASS: 3",
+    "full_app_tests": "PASS: 13",
+    "browser_review": "BLOCKED: attached browser cannot reach the local production build",
+    "typescript": "PASS",
+    "production_build": "PASS",
+    "scope": "StudioNet live workflow verified; final browser layout review is blocked by local server reachability. Portal unsubmitted."
+  },
+  "historical_provenance": {
+    "artifact": "public/evidence/historical-fine-print-v1.json",
+    "retained_case_id": "cosmetic-date-only-timing-recovery",
+    "retained_outcome": "TRIGGERED",
+    "retained_transaction": "0x06d23da7abc6fa10979fc5610c5373247575d727889d08f055fbd8f0b2ae2a8a",
+    "separate_void_transaction": "0xc4662e470cfe3ef25c332e2340a853a9c59af59fcf04384eeef3d4ad6121f2be",
+    "deployed_evaluator_confirmed": false,
+    "earlier_passage_complete": false,
+    "second_reading_case_is_reconstruction": true
+  },
+  "preview": {
+    "url": "https://second-reading-preview-pzmstdrqs-wattxs-projects.vercel.app",
+    "deployment_id": "dpl_EC3THoURjANvirX8PmMEMMcSizBo",
+    "target": "preview",
+    "status": "READY",
+    "access": "VERCEL_SIGN_IN_REQUIRED",
+    "billing_plan": "hobby",
+    "authenticated_root_http_status": 404,
+    "updated_source_upload": "BLOCKED_BY_AUTOMATIC_APPROVAL_REVIEW",
+    "first_deployment_target_mistake_cleanup": "Default alias and first production deployment removed; only the explicit preview deployment remains.",
+    "cli_test_credential": "CREATED_BY_CLI_REVOKED_AND_VERIFIED_ABSENT"
+  },
+  "portal": {
+    "destination": "GenLayer Builder → Projects",
+    "draft": "docs/BUILDER_PROJECTS_DRAFT.md",
+    "opened": false,
+    "submitted": false,
+    "repository_visibility_changed": false,
+    "evidence_type_preference": "GenLayer Explorer Contract",
+    "evidence_type_checked_in_form": false
+  },
+  "artifacts": {
+    "README.md": "b7ab8c6832d1f41972f9de5cea6e38f1aedcf260ec0fe92b96ea8151bf9a2ece",
+    "PRODUCT.md": "26d1cf14afac9d45e2d67fd5e8f25b0c3eb5ba6a19af2acd661c23ee99ee0f3b",
+    ".impeccable/direction.md": "715c73f896af6160f992b34444970194f553bd4feaaa9b4b8d4cb03dc96fb77e",
+    "package.json": "adb7f6d2d22180f447f622584239038a93c8eccea84bbda3c0649aa5f8b40f75",
+    "package-lock.json": "b845cbb946c9c0b187d062ff3eb8103f57a52edd11f93f2cd8495e300deeeec4",
+    ".env.example": "c2fbecec5d1d7ad6b6d5e09906ecc7e7682ff4642a96def08a658ab6295e0abc",
+    "data/suite.json": "0c80ce28a23ed83b00bab97c2f8c4c70bed5e8c98aa3258f8f3d44f8f76567ba",
+    "data/rules.json": "1dd8b6701385c8e831775bd3bc4c148725bd2bec86fce20692a40d6a7627b184",
+    "contracts/second_reading.template.py": "a2b26922830a836541579cf8ab2c6c5d938118ad773cf1c4024a05695eb4c66d",
+    "contracts/second_reading.py": "e3f7ef69b489f4f9da5287c29e578c119877ba16a8a2b31b339d668b44bdb4dd",
+    "scripts/build_contract.py": "4f74383ed89ff2f8b4165eed33b13bb27748fbb0185b5fd7dd9eccf30505fe7b",
+    "scripts/verify_proof.py": "9c6f433152b09353bec4c88b8f930944343809fdcca022c6124cbf2b58ea7e8d",
+    "docs/BUILDER_PROJECTS_DRAFT.md": "e339641a75ee786a88068c5758f4ada4907b66d5557cf10e2d10a7d542fab752",
+    "public/evidence/historical-fine-print-v1.json": "c1515c0180a6925104bf8129d632e6289a37d9d41c35403254922aa406f825f1",
+    "app/page.tsx": "030c8a051a383e1d6a83d06a4255f68bebb228f8eed15c083cf8b4bd9c3eded3",
+    "app/globals.css": "7e06b4326b6edd0fbae455227edf5cf4611405e0f2cfbc2f486dad340efc4cd8",
+    "lib/chain.ts": "506088c6d133f4ff267d1073bbd89e12e7125d7e2584f465feb75b7b01b39489",
+    "lib/network.ts": "f0f9ad42ee364680e239f7bd60043703bd0ff541f629a6c545cf599a1edc3994",
+    "lib/source-bindings.ts": "6893cbdc87513cfbb2050d657a6527f379913329f17f1981e713842b9a5dade0",
+    "lib/types.ts": "ed90391f2d0c477aad6ecb626c92862acf8cfbc4acad3eab4da166e0b71ad258",
+    "tests/source-bindings.test.ts": "0b8edd0062eb33a6761904cfffa5b2e320ac36d763fbb5513279e11adc659a35",
+    "tests/network.test.ts": "2c09cd302ec62644fec4226198c7311316d24b6640a138de5d5dff9402190020",
+    "tests/direct/test_second_reading.py": "b6b940b77b4f674414c3702804372fe13f158dbf8c4c9e559501553b21c4a6d3",
+    "requirements-test.txt": "b52ae379a27c18095444ebeae377e8eb36dc18937ff88d9f72f46c8a133d4c6f",
+    "proof/contract-check.log": "7fa3e1371a2db95c8c6f4e9140d7f836ff210c96d2b82e945ec8d79c99281afc",
+    "proof/contract-lint.log": "0030761b9abaa8ce97cfb0f246edca267d613a6dc16b9cee0ade36f048cce063",
+    "proof/contract-schema.log": "071d7776303fe60cb52c2bec87b4c82a2603f492dfcec2d91021e92071513a5c",
+    "proof/direct-tests.log": "547a45521a31b3e6fbf38b3c038f59a44a822b6fbd9a4ff0ff1736501164b101",
+    "proof/ui-tests.log": "68202432b6b95d539dfc714bfd9cb4495eef8dddc4b9ba88c0832af634ee52ab",
+    "proof/network-tests.log": "2e3dc984c9932fa38f809975d06d97ed2dc15de8f5a2a568ae5759e582f6722f",
+    "proof/typecheck.log": "b001ccfb460f98a32fabddd6fc9113e735888642b31803e1c9d73a5c711fb7aa",
+    "proof/production-build.log": "9ef69a370eb7aca7ef1ca8cc3cd0c803c2a396f14b5a00a3f99da78b90c0726b",
+    "docs/SCALE_AND_CONTINUATION.md": "7c62cb0e57a60f9847cf1d5be8fe42d02396cb6d1c0cc9ee1c6608885491319e",
+    "lib/transaction-journal.ts": "28c71cccf473d1e353af27ace3ead106643bf1a65b8b81acdb604d717135cb5a",
+    "tests/transaction-journal.test.ts": "75e1efc6c10c312e1124a9a645262373a7618778c1939c2657c5c5d76c4d1f32",
+    "vercel.json": "09ccb233849ac5b1ab2ea69fe8021fcfa6135742e6e9bd608f3727d32efbc40b",
+    "proof/local-browser-review.md": "7c5ecc6fa2d328df6ed818a091d9b1dc4c842094107c463a17e51541f1eac142",
+    "proof/app-tests.log": "0f76ec489b4c12c57a7b5e91383264941b96937ff1fb3251ce4caf83641c2210",
+    "scripts/inspect_studionet.ts": "59cef709c61637ed4f38b61ec6d875215aedcaa92ca7a61f47045c655ec461f4",
+    "docs/STUDIONET_SUBMISSION_PLAN.md": "c7563625886cbf09f1784ca529641ca86d77e528eac81462c9a918e82995e58e",
+    "proof/studionet/live-proof-v1.json": "19fb214430aeae51b5b5df4e09faccde6ab67bc3e02ef93adad480352e4cd55e",
+    "proof/studionet/live-proof-v2.json": "f2da3f913088524f5c7b3b545e970b60dbf7b17c4899ccd1a75072f5478375d2",
+    "proof/studionet/explorer-contract-evidence.json": "597b4275e75d092c448df64fc0cd54c42fcd2d831479d111d5d77d96780e62a2"
+  },
+  "live_studionet_proof": {
+    "writes_submitted": true,
+    "network": {
+      "name": "GenLayer StudioNet",
+      "cli_profile": "studionet",
+      "chain_id": 61999,
+      "rpc": "https://studio.genlayer.com/api",
+      "rpc_chain_id_verified": true,
+      "protocol_fees_enabled": true,
+      "observed_account_balance_gen": "19.929970727999867634",
+      "verified_on": "2026-12-09",
+      "signer_address": "0xdB433ff614bDD1ecE21Aa97221C3E0a7ecf79c92",
+      "default_fee_quote_gen": "0.100000000000010352"
+    },
+    "contract_address": "0xAb1c828c714e82df578e6b412AA26dF68bE3d560",
+    "deployment_transaction": "0x2eff45436eb0e35b7b22ef1b83bab6172f70d015eaf4f6cf3bec3d3cdb13cc96",
+    "evaluation_transactions": [
+      "0x3f1ef53b73e55b7d184219cf7b375046d4aa79bd76db3facd4bf62b72658aca7",
+      "0x6c8826fa6d19be6dbbcc24c1975082c16dcfff9487285cc9062cfc3a718b631e",
+      "0x37626a7beebb0d797b54a8c31b5ab5e3ace1aa10dfeb6a53d61a4bea6ce4bceb",
+      "0xd22cce0fed26da7b7c8aeb123f1d7a13fd26ef3d5b1c4d9d31445aa3d1315c41",
+      "0x55ff91b56bd969d6009aa0478e17fdb9a9cd992c92cc90525e71d7c5b8d23ed2",
+      "0x6bcc57a7c795d7572c89258f395bff8bf1480c0370d5c2bada77f1234bfb2189",
+      "0x0093846675e3355b0143de447d1265977243b0d87992286a69fb5e12aae02048",
+      "0xabdfbbbba0c3fa1e8cd109531fdb037764ce25e0f57d91df81da2d7cfde754bc",
+      "0x545d88e678aea5e6076bc349bc4c86ed6848fdb37e6d398779e2529f500a601c"
+    ],
+    "promotion_transaction": "0x7f68eac6d3514cbc0c7168e300c1302ad62a26c20cf077b89154dca3813b5bae",
+    "active_rule_readback": {
+      "version": "candidate",
+      "digest": "3ad15592777644a1f0d69dfa57b7a908dc0fa6698db63c6535e9edaed9c4a0df",
+      "fresh_example_id": "v2-active-fresh-positive",
+      "fresh_example_outcome": "TRIGGERED",
+      "fresh_example_transaction": "0x545d88e678aea5e6076bc349bc4c86ed6848fdb37e6d398779e2529f500a601c"
+    },
+    "explorer_contract_evidence": {
+      "evidence_type": "GenLayer Explorer Contract",
+      "entries": [
+        {
+          "version": "V1",
+          "address": "0x1D4729B0c37f60EfB9Ef42089bd185E47f32ea6B",
+          "url": "https://explorer-studio.genlayer.com/address/0x1D4729B0c37f60EfB9Ef42089bd185E47f32ea6B",
+          "verified": true,
+          "page_title": "GenLayer Studio Explorer",
+          "displayed_address": "0x1D4729B0c37f60EfB9Ef42089bd185E47f32ea6B",
+          "network_observed": "GenLayer StudioNet Explorer",
+          "deployment_transaction": "0x70db302fe67718238b78e0e006e397d5c1ee33a3a2ed74d26b508561fca64662"
+        },
+        {
+          "version": "V2",
+          "address": "0xAb1c828c714e82df578e6b412AA26dF68bE3d560",
+          "url": "https://explorer-studio.genlayer.com/address/0xAb1c828c714e82df578e6b412AA26dF68bE3d560",
+          "verified": true,
+          "page_title": "GenLayer Studio Explorer",
+          "displayed_address": "0xAb1c828c714e82df578e6b412AA26dF68bE3d560",
+          "network_observed": "GenLayer StudioNet Explorer",
+          "deployment_transaction": "0x2eff45436eb0e35b7b22ef1b83bab6172f70d015eaf4f6cf3bec3d3cdb13cc96"
+        }
+      ]
+    },
+    "contracts": [
+      {
+        "version": "V1",
+        "address": "0x1D4729B0c37f60EfB9Ef42089bd185E47f32ea6B",
+        "deployment_transaction": "0x70db302fe67718238b78e0e006e397d5c1ee33a3a2ed74d26b508561fca64662",
+        "active_rule_digest": "25669ca50a0a595faea9e7846fc2276c9ec91afd3e7719b6ed8353c8b81e2c96",
+        "status": "DEPLOYED_HISTORICAL"
+      },
+      {
+        "version": "V2",
+        "address": "0xAb1c828c714e82df578e6b412AA26dF68bE3d560",
+        "deployment_transaction": "0x2eff45436eb0e35b7b22ef1b83bab6172f70d015eaf4f6cf3bec3d3cdb13cc96",
+        "active_rule_digest": "3ad15592777644a1f0d69dfa57b7a908dc0fa6698db63c6535e9edaed9c4a0df",
+        "status": "ACTIVE"
+      }
+    ],
+    "v1": {
+      "address": "0x1D4729B0c37f60EfB9Ef42089bd185E47f32ea6B",
+      "journal": "proof/studionet/live-proof-v1.json",
+      "baseline_score": "1/4",
+      "candidate_semantic_passes": 2,
+      "candidate_consensus_disagreements": 3,
+      "incorrect_infrastructure_failure_records": 2,
+      "promotion_status": "DENIED",
+      "active_rule_digest": "25669ca50a0a595faea9e7846fc2276c9ec91afd3e7719b6ed8353c8b81e2c96"
+    },
+    "v2": {
+      "address": "0xAb1c828c714e82df578e6b412AA26dF68bE3d560",
+      "journal": "proof/studionet/live-proof-v2.json",
+      "suite_digest": "b3ec964e6c8223b04e30e560d2f90b653748f605ff9dfb35be1067e524c715f2",
+      "baseline_score": "1/4",
+      "candidate_score": "4/4",
+      "candidate_digest": "3ad15592777644a1f0d69dfa57b7a908dc0fa6698db63c6535e9edaed9c4a0df",
+      "early_promotion_status": "DENIED",
+      "early_promotion_transaction": "0x8e45a02f4e713df4116bef22439f2606793f4bc9c848cf4b1daff029d6be299e",
+      "promotion_status": "PROMOTED",
+      "promotion_transaction": "0x7f68eac6d3514cbc0c7168e300c1302ad62a26c20cf077b89154dca3813b5bae",
+      "active_rule_digest": "3ad15592777644a1f0d69dfa57b7a908dc0fa6698db63c6535e9edaed9c4a0df",
+      "active_example_id": "v2-active-fresh-positive",
+      "active_example_outcome": "TRIGGERED",
+      "active_example_transaction": "0x545d88e678aea5e6076bc349bc4c86ed6848fdb37e6d398779e2529f500a601c"
+    }
+  },
+  "submission_dependencies": {
+    "public_demo_url": null,
+    "source_repository_url": null,
+    "explanation": "The prior hosted preview is unusable; the updated source upload was blocked by automatic approval review. No alternate publish route or repository visibility change has been attempted."
+  }
+}

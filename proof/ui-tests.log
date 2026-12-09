@@ -1,0 +1,16 @@
+
+> second-reading@1.0.0 test
+> tsx --test tests/*.test.ts
+
+✔ canonical JSON sorts nested object keys and preserves array order (1.9718ms)
+✔ exact local suite, rules, and every evidence row match the contract (14.6766ms)
+✔ one altered evidence digest locks the signed-out comparison (4.7355ms)
+✔ a dropped case or changed rule text fails the contract binding (3.9008ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 821.6363

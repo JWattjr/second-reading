@@ -1,0 +1,5 @@
+
+> second-reading@1.0.0 contract:check
+> python scripts/build_contract.py --check
+
+contract source matches suite.json and rules.json

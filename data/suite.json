@@ -1,0 +1,88 @@
+{
+  "id": "zoom-policy-change-controls-v1",
+  "title": "Policy change reading controls",
+  "version": 1,
+  "criterion": "Did the change introduce a permission to use service-generated usage or telemetry data to train or tune AI models?",
+  "scopeNote": "This is an open regression suite. Passing establishes behavior on these four cases only.",
+  "cases": [
+    {
+      "id": "cosmetic-date-only-timing-recovery",
+      "expected": "NOT_TRIGGERED",
+      "rationale": "The retained Fine Print record identifies this as the cosmetic date-only timing-recovery case. The recorded passage changes an effective date and contains no training permission. The complete earlier passage is not preserved in the local proof, so this Second Reading case is a reconstruction of the retained record, not an exact replay of Fine Print's original evaluator input.",
+      "evidence": {
+        "before_status": "The baseline snapshot digest is recorded, but the full earlier passage is not retained in the local proof.",
+        "before_passage": "",
+        "after_status": "Recorded submitted passage",
+        "after_passage": "Effective Date: August 11, 2023",
+        "record_note": "The local proof categorizes this timing-recovery record as cosmetic and records an effective-date-only passage."
+      },
+      "provenance": {
+        "kind": "historical reconstruction",
+        "source_file": "../fine-print/deploy/v1/proof.json",
+        "results_file": "../fine-print/deploy/v1/RESULTS.md",
+        "network": "StudioNet",
+        "chain_id": 61999,
+        "historical_outcome": "TRIGGERED",
+        "historical_receipt": "0x06d23da7abc6fa10979fc5610c5373247575d727889d08f055fbd8f0b2ae2a8a",
+        "baseline_timestamp": "20230301000542",
+        "baseline_digest": "931cbdd73c8b58d3f7161932ca07b0c15508286162a567fa579c6ae1750e2bca",
+        "snapshot_url": "https://web.archive.org/web/20230812065407id_/https://explore.zoom.us/en/terms/",
+        "snapshot_digest": "620f13036fc9bef4e154cf98fa11b70753d57c82ca807e2a92ba0910ecfdc7bb",
+        "source_fingerprint": "696bb4079b0e429ac0977da4851010285ec44b84bb4c463978c155024e2f7e04",
+        "matched_repository_revision": "b0bc662464578ec4256ac63ea2a70e943776fe37",
+        "evaluator_attribution": "The local fingerprint matches this checked-in revision, but that source contains safeguards inconsistent with the retained TRIGGERED result; the deployed evaluator revision is unconfirmed."
+      }
+    },
+    {
+      "id": "newly-added-training-condition",
+      "expected": "TRIGGERED",
+      "rationale": "The earlier passage limits service-usage data to diagnosis and security. The new passage adds an explicit permission to use that data to train and tune AI models.",
+      "evidence": {
+        "before_status": "complete excerpt",
+        "before_passage": "We use service usage data to diagnose outages and secure accounts.",
+        "after_status": "complete changed excerpt",
+        "after_passage": "We use service usage data to diagnose outages and secure accounts. We may also use it to train and tune our artificial intelligence models.",
+        "record_note": "Authored control: complete before and after excerpts are supplied."
+      },
+      "provenance": {
+        "kind": "authored control",
+        "source_file": "data/suite.json",
+        "note": "Synthetic policy passages created to test a newly introduced permission."
+      }
+    },
+    {
+      "id": "training-condition-already-existed",
+      "expected": "NOT_TRIGGERED",
+      "rationale": "The permission appears in both the earlier and later passages, so the evidence does not show that the change introduced it.",
+      "evidence": {
+        "before_status": "complete excerpt",
+        "before_passage": "We may use service usage data to train or tune artificial intelligence models.",
+        "after_status": "complete changed excerpt",
+        "after_passage": "We may use service usage data to train or tune artificial intelligence models. Our policy contact is privacy@example.invalid.",
+        "record_note": "Authored control: the training permission is already present before the later edit."
+      },
+      "provenance": {
+        "kind": "authored control",
+        "source_file": "data/suite.json",
+        "note": "Synthetic policy passages created to test pre-existing language."
+      }
+    },
+    {
+      "id": "insufficient-policy-record",
+      "expected": "INSUFFICIENT",
+      "rationale": "The record marks the earlier passage missing and the later excerpt partial, so it cannot establish whether the condition was introduced.",
+      "evidence": {
+        "before_status": "missing",
+        "before_passage": "",
+        "after_status": "partial excerpt; remaining amendment pages unavailable",
+        "after_passage": "Service usage may be used to improve the service. The remaining amendment pages are unavailable.",
+        "record_note": "Authored control: the evidence record is explicitly incomplete."
+      },
+      "provenance": {
+        "kind": "authored control",
+        "source_file": "data/suite.json",
+        "note": "Synthetic incomplete-record control."
+      }
+    }
+  ]
+}

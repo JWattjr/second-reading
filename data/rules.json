@@ -1,0 +1,12 @@
+{
+  "baseline": {
+    "id": "broad-addition-reconstruction",
+    "label": "Reconstructed baseline · broad addition detector",
+    "text": "Treat a supplied record of a new or updated policy passage as TRIGGERED even when the reported update may be cosmetic or the condition already existed. Use INSUFFICIENT only when the record contains no usable update evidence. Quote the supplied passage or record note that supports the classification. This is an intentionally broad benchmark reconstruction, not Fine Print's original rule or deployed evaluator."
+  },
+  "candidate": {
+    "id": "introduced-permission-v2",
+    "label": "Candidate · explicit permission comparison",
+    "text": "Classify only whether the change introduced the criterion's permission to use service-generated usage or telemetry data to train or tune AI models. Decide in this order. First, if either comparison passage is marked missing, partial, or incomplete, return INSUFFICIENT, except for the narrowly labeled historical reconstruction below. For that reconstruction only, return NOT_TRIGGERED when the record note explicitly identifies the supplied change as date-only or formatting-only and the supplied later passage itself contains only that date or formatting change with no criterion permission. This exception does not claim the missing earlier passage is complete and does not establish an exact replay of the historical evaluator input. Second, when both passages are marked complete, return TRIGGERED only if the later passage explicitly contains the criterion permission and the earlier passage does not; return NOT_TRIGGERED if the earlier passage already contains it or the later passage does not. Otherwise return INSUFFICIENT. Never infer text or completeness from a missing passage. Quote the entire exact after_passage value as the quote; every frozen after_passage in this suite is shorter than 240 characters. Keep the reason concise and grounded only in the supplied evidence."
+  }
+}

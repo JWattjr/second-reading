@@ -1,0 +1,34 @@
+{
+  "name": "second-reading",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --webpack --port 3134",
+    "build": "next build --webpack",
+    "start": "next start --port 3134",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "contract:build": "python scripts/build_contract.py",
+    "contract:check": "python scripts/build_contract.py --check",
+    "contract:lint": "python -X utf8 -m genvm_linter.cli lint contracts/second_reading.py",
+    "contract:schema": "python -X utf8 -m genvm_linter.cli schema contracts/second_reading.py",
+    "test:direct": "python -m pytest tests/direct -q",
+    "inspect:studionet": "tsx scripts/inspect_studionet.ts",
+    "studionet:live": "tsx scripts/studionet_live.ts",
+    "verify:proof": "python scripts/verify_proof.py"
+  },
+  "dependencies": {
+    "genlayer-js": "2.2.0",
+    "next": "16.4.6",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.9.1",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3"
+  }
+}

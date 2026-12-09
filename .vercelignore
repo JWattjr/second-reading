@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.vercel/
+.pytest_cache/
+.impeccable/
+artifacts/
+tests/
+**/__pycache__/
+*.py[cod]
+*.tsbuildinfo
+requirements-test.txt
+proof/
+.env*
+.tmp-local-server.*.log

@@ -1,0 +1,44 @@
+{
+  "source": {
+    "repository": "fine-print",
+    "results_file": "deploy/v1/RESULTS.md",
+    "proof_file": "deploy/v1/proof.json",
+    "network": "StudioNet",
+    "chain_id": 61999
+  },
+  "recorded_case": {
+    "case_id": "cosmetic-date-only-timing-recovery",
+    "submitted_passage": "Effective Date: August 11, 2023",
+    "recorded_outcome": "TRIGGERED",
+    "payout_wei": "10",
+    "transaction": "0x06d23da7abc6fa10979fc5610c5373247575d727889d08f055fbd8f0b2ae2a8a",
+    "criterion_summary": {
+      "affirmative_permission_criteria": "NOT_TRIGGERED",
+      "added_absence_criterion": "TRIGGERED",
+      "added_absence_criterion_text": "The policy contains no provision addressing use of service-generated usage or telemetry data for machine learning or AI model training or tuning."
+    },
+    "snapshot": {
+      "baseline_timestamp": "20230301000542",
+      "baseline_digest": "931cbdd73c8b58d3f7161932ca07b0c15508286162a567fa579c6ae1750e2bca",
+      "url": "https://web.archive.org/web/20230812065407id_/https://explore.zoom.us/en/terms/",
+      "digest": "620f13036fc9bef4e154cf98fa11b70753d57c82ca807e2a92ba0910ecfdc7bb"
+    },
+    "source_attribution": {
+      "sha256_fingerprint": "696bb4079b0e429ac0977da4851010285ec44b84bb4c463978c155024e2f7e04",
+      "matching_checked_in_revision": "b0bc662464578ec4256ac63ea2a70e943776fe37",
+      "deployed_evaluator_confirmed": false,
+      "reason": "The checked-in source has date/formatting and absence-criterion safeguards inconsistent with the retained TRIGGERED result."
+    }
+  },
+  "separate_void_case": {
+    "case_id": "cosmetic-date-only",
+    "outcome": "VOID",
+    "transaction": "0xc4662e470cfe3ef25c332e2340a853a9c59af59fcf04384eeef3d4ad6121f2be",
+    "note": "This is a different attempt and is not the recorded false positive above."
+  },
+  "limits": [
+    "The local proof preserves the later passage and snapshot hashes but not the complete earlier passage.",
+    "The source fingerprint maps to a checked-in revision whose safeguards conflict with this recorded outcome.",
+    "Second Reading benchmark runs are reconstructions and do not change Fine Print's deployment."
+  ]
+}

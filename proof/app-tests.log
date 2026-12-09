@@ -1,0 +1,25 @@
+
+> second-reading@1.0.0 test
+> tsx --test tests/*.test.ts
+
+✔ the SDK uses the official stable StudioNet chain and RPC (1.0986ms)
+✔ evidence links use the StudioNet GenLayer Explorer (0.254ms)
+✔ StudioNet RPC preflight rejects other networks and malformed chain IDs (1.5573ms)
+✔ canonical JSON sorts nested object keys and preserves array order (1.3609ms)
+✔ exact local suite, rules, and every evidence row match the contract (14.3454ms)
+✔ one altered evidence digest locks the signed-out comparison (2.6668ms)
+✔ a dropped case or changed rule text fails the contract binding (2.2471ms)
+✔ journal keeps distinct hashes for one operation and preserves finality across tabs (5.1295ms)
+✔ a pending receipt blocks even a different write until finality is known (1.0619ms)
+✔ a finalized result cannot be replayed and an evaluation failure must be classified (0.561ms)
+✔ consensus disagreement is not a successful contract write even when execution returned (1.3706ms)
+✔ majority agreement and older receipts without a consensus field remain supported (0.2157ms)
+✔ only explicit validator or leader timeouts unlock an infrastructure retry (0.1975ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5644.1613
